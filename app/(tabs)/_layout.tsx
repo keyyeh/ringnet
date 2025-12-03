@@ -58,6 +58,16 @@ export default function TabLayout() {
       />
 
       <Tabs.Screen
+        name="warranty-search"  
+        options={{
+          title: 'Bảo hành',
+          tabBarIcon: ({ color, size }) => (
+            <Feather name="shield" size={size} color={color} />
+          ),
+        }}
+      />
+
+      <Tabs.Screen
         name="profile"
         options={{
           title: 'Hồ sơ',
